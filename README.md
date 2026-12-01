@@ -1,6 +1,6 @@
 # Which patient metadata helps skin cancer detection? (PAD-UFES-20)
 
-ENGG 680, Group 2 | [Team member names]
+ENGG 680, Group 2 | Hasan Murad, Aashir Ali, Jawad Darwish, Ahmad Youssef
 
 This project asks which kinds of patient information add reliable predictive value to an image-based skin cancer classifier, a question relevant to designing a triage tool that only asks patients for the information that helps. We use the PAD-UFES-20 smartphone dataset. A frozen, pretrained ResNet-50 turns each lesion photo into a feature vector, groups of clinical metadata are added, and an XGBoost classifier with patient-grouped cross-validation measures how much each metadata group improves detection over the image alone.
 
@@ -99,11 +99,5 @@ AUPRC for a random classifier equals the cancer rate (0.73 here), so compare AUP
 
 Dependencies: Python 3, pandas, NumPy, Pillow, PyTorch, timm, scikit-learn, XGBoost, Matplotlib and seaborn. All except `timm` are preinstalled on Colab, and the notebook installs `timm` itself.
 
-## Team and acknowledgements
 
-- [Name], [role]
-- [Name], [role]
-- [Name], [role]
-- [Name], [role]
-
-Course: ENGG 680 [term/year]. Dataset: PAD-UFES-20, Pacheco et al., 2020. Pretrained ResNet-50 weights and utilities from the `timm` library.
+Dataset: PAD-UFES-20, Pacheco et al., 2020. Pretrained ResNet-50 weights and utilities from the `timm` library.
